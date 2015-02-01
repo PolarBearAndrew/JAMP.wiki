@@ -1,0 +1,27 @@
+express 4.x以后将express命令独立到 express-generator包中，所以想使用express初始化项目目录，可以
+
+->$ npm install express-genrator
+
+$ npm install express-generator -g
+-g 选项是指安装到全局
+
+查看express命令选项
+$ express -h
+ 
+  Usage: express [options] [dir]
+--------------------------------------------------------------------------------
+  Options:
+ 
+    -h, --help          查看帮助信息
+    -V, --version       查看版本
+    -e, --ejs           增加ejs模板引擎 (默认模板引擎是jade)
+        --hbs           增加 handlebars 引擎支持
+    -H, --hogan         增加 hogan.js引擎支持
+    -c, --css <engine>  增加 stylesheet 引擎支持(less|stylus|compass) (默认使用css)
+    -f, --force         如果没有该目录则创建
+----------------------------------------------------------------------------------
+如果要初始化myapp这个项目目录
+$ express myapp
+即會在該目錄下生成基本架構文件
+
+資料來源: http://54im.com/node-js/use-express-generator-init-nodejs-project.html
